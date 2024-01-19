@@ -31,5 +31,3 @@ You can learn more about using the REST service via Swagger or collecting data v
 | PROD | Geoserver WFS | ? |
 
 If you need information on how to get authorized for using the REST endpoint, please click [here](https://github.com/danmarksmiljoeportal/DkJord/wiki/Authentication-and-Authorisation).
-
-If you need help to get started using the REST API you can download the sample app from [here](https://github.com/danmarksmiljoeportal/DkJord/wiki/Sample-App).
