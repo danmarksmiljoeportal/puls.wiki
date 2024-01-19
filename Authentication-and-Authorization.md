@@ -1,6 +1,6 @@
 The PULS API is user specific, i.e. the scope of commands and queries are determined by the user's organization specified in the attached access token.
 
-## Security and Authorization 
+## Security
 The PULS REST API is secured using Danmarks Miljøportal's identity provider, that requires a set of client credentials. Please contact Danmarks Mlijøportal's support at support@miljoeportal.dk to get a client id and client secret for authorization.
 
 In order to communicate with the api, the code has to use the OAUTH codeflow against the endpoint. That means you have to contact DMP for registration on the DMP useradm for both test and production.
