@@ -1,4 +1,4 @@
-PULS .... {fill in}
+PULS (PunktUdLedningsSystem - Point Source Discharge System) is the waste water authorities' database for master data and discharge data from point sources such as waste water treatment plants, industry, outfalls, and aquaculture facilities. PULS also collects municipal data on bathing water. The authorities can, via the user interface, report and make calculations on compliance with conditions and substance quantity discharge.
 
 The information is retrieved from Denmark's public authorities in cooperation with private laboratories, who collect the original data via a REST service, and it is distributed both via the same REST service, a public web site, a distribution database, and via a wfs/wms endpoint. 
 
