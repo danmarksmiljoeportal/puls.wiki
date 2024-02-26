@@ -34,6 +34,6 @@ You can learn more about using the REST service via Swagger or collecting data v
 | PROD  | Geoserver WFS | https://arld-prod-pulsgeo-app.azurewebsites.net/geoserver/wfs | [Example](https://arld-prod-pulsgeo-app.azurewebsites.net/geoserver/wfs?REQUEST=GetFeature&SERVICE=WFS&VERSION=1.0.0&Typename=puls:Badevand&BBOX=257261.69844020798,5904506.065857885,862738.301559792,6495493.934142115&maxFeatures=5)
 | PROD | OWS | https://puls-prod-geo-app.azurewebsites.net/geoserver/ows | For PULS's internal use only|
 
-If you need information on how to get authorized for using the REST endpoint, please click [here](https://github.com/danmarksmiljoeportal/DkJord/wiki/Authentication-and-Authorisation).
+If you need information on how to get authorized for using the REST endpoint, please click [here](https://github.com/danmarksmiljoeportal/puls/wiki/Authentication-and-Authorization).
 
 If you need more information on the data of the wfs and wms endpoints, please click [here](https://github.com/danmarksmiljoeportal/puls/wiki/WFS-and-WMS).
