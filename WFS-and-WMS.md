@@ -34,7 +34,7 @@ PULS offers distribution tables that extract data from the main database and exp
 | LatestDischargePhosphor | double | Nej |
 
 ## Indications (Outfall types based on SewerStructure):
-![image.png](/.attachments/image-b1ece34c-50c6-4453-9b2c-39f3807a04e6.png)
+![image](https://github.com/danmarksmiljoeportal/puls/assets/33823923/196e7392-3f2c-43a3-8f9d-aa4e539e40b3)
 - Separat regnvand uden bassin: SewerStructure = 1
 - Separat regnvand med bassin: SewerStructure = 2
 - Overløbsbygværk uden bassin: SewerStructure IN (3, 4) 
@@ -62,7 +62,7 @@ PULS offers distribution tables that extract data from the main database and exp
 | LatestProduction | double | Nej |
 
 ## Indications (based on their activeness):
-![image.png](/.attachments/image-8503d332-03d7-41ad-af99-4b2e4a86cedd.png)
+![image](https://github.com/danmarksmiljoeportal/puls/assets/33823923/382db8ce-6b98-43be-80af-bfdb817512e7)
 - Aktive: The station is still active
 - Nedlagt: The station has been closed.
 
@@ -89,8 +89,8 @@ PULS offers distribution tables that extract data from the main database and exp
 | LatestDischargePhosphor | double | Nej |
 
 ## Indications (based on their activeness):
-![image.png](/.attachments/image-d73dead2-f115-4b0d-88dd-6a147fb8ea8b.png)
-- Aktive: The station is still active
+![image](https://github.com/danmarksmiljoeportal/puls/assets/33823923/39f2c34d-dfed-4f5b-9151-60e6550ebff1)
+- Aktiv: The station is still active
 - Nedlagt: The station has been closed.
 
 # **Badevand: Stamdata**
@@ -111,7 +111,7 @@ PULS offers distribution tables that extract data from the main database and exp
 | BlueFlag | boolean | Ja |
 
 ## Indications (based on their latest classification):
-![image.png](/.attachments/image-217dbe32-fc99-42e8-95d4-133b6737cbd8.png)
+![image](https://github.com/danmarksmiljoeportal/puls/assets/33823923/1db89e03-0fd9-488a-b7cd-1842778c7bb9)
 - Udmærket: Excellent
 - God: Good 
 - Tilfredsstillende: Sufficient
