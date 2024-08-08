@@ -13,7 +13,7 @@ You can learn more about using the REST service via Swagger or collecting data v
 | UDV | API Spec | https://puls-api.udv.miljoeportal.dk/openapi/ |
 | UDV | PULS Web Site | https://puls.udv.miljoeportal.dk/ |
 | UDV  | Geoserver WMS | https://pulsgeo.udv.miljoeportal.dk/geoserver/wms | [Example](https://pulsgeo.udv.miljoeportal.dk/geoserver/wms?REQUEST=GetMap&SERVICE=WMS&VERSION=1.3.0&FORMAT=image%2Fpng&STYLES=&TRANSPARENT=TRUE&LAYERS=puls%3ARegnbetingedeudloeb&WIDTH=1004&HEIGHT=865&CRS=EPSG%3A25832&BBOX=675344.0428901701%2C6146651.63970497%2C676477.989667552%2C6147628.595842854) 
-| UDV  | Geoserver WFS | pulsgeo.udv.miljoeportal.dk/geoserver/wfs | [Example](https://pulsgeo.udv.miljoeportal.dk/geoserver/wfs?REQUEST=GetFeature&SERVICE=WFS&VERSION=1.0.0&Typename=puls%3ABadevand&maxFeatures=5)
+| UDV  | Geoserver WFS | https://pulsgeo.udv.miljoeportal.dk/geoserver/wfs | [Example](https://pulsgeo.udv.miljoeportal.dk/geoserver/wfs?REQUEST=GetFeature&SERVICE=WFS&VERSION=1.0.0&Typename=puls%3ABadevand&maxFeatures=5)
 | UDV | OWS | https://pulsgeo.udv.internal.miljoeportal.dk/geoserver/ows | For PULS's internal use only|
 | TEST | Rest | https://puls-api.test.miljoeportal.dk |
 | TEST | API Spec | https://puls-api.test.miljoeportal.dk/openapi/ |
