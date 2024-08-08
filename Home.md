@@ -12,27 +12,27 @@ You can learn more about using the REST service via Swagger or collecting data v
 | UDV | Rest | https://puls-api.udv.miljoeportal.dk |
 | UDV | API Spec | https://puls-api.udv.miljoeportal.dk/openapi/ |
 | UDV | PULS Web Site | https://puls.udv.miljoeportal.dk/ |
-| UDV  | Geoserver WMS | https://arld-udv-pulsgeo-app.azurewebsites.net/geoserver/wms | [Example](https://arld-udv-pulsgeo-app.azurewebsites.net/geoserver/wms?layers=puls%3aAkvakulturanlaeg&SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&FORMAT=image%2Fpng&TRANSPARENT=TRUE&WIDTH=256&HEIGHT=256&CRS=EPSG%3A25832&STYLES=&BBOX=560000%2C6060000%2C780000%2C6280000) 
-| UDV  | Geoserver WFS | https://arld-udv-pulsgeo-app.azurewebsites.net/geoserver/wfs | [Example](https://arld-udv-pulsgeo-app.azurewebsites.net/geoserver/wfs?REQUEST=GetFeature&SERVICE=WFS&VERSION=1.0.0&Typename=puls:Badevand&BBOX=257261.69844020798,5904506.065857885,862738.301559792,6495493.934142115&maxFeatures=5)
-| UDV | OWS | https://puls-udv-geo-app.azurewebsites.net/geoserver/ows | For PULS's internal use only|
+| UDV  | Geoserver WMS | https://pulsgeo.udv.miljoeportal.dk/geoserver/wms | [Example](https://pulsgeo.udv.miljoeportal.dk/geoserver/wms?REQUEST=GetMap&SERVICE=WMS&VERSION=1.3.0&FORMAT=image%2Fpng&STYLES=&TRANSPARENT=TRUE&LAYERS=puls%3ARegnbetingedeudloeb&WIDTH=1004&HEIGHT=865&CRS=EPSG%3A25832&BBOX=675344.0428901701%2C6146651.63970497%2C676477.989667552%2C6147628.595842854) 
+| UDV  | Geoserver WFS | pulsgeo.udv.miljoeportal.dk/geoserver/wfs | [Example](https://pulsgeo.udv.miljoeportal.dk/geoserver/wfs?REQUEST=GetFeature&SERVICE=WFS&VERSION=1.0.0&Typename=puls%3ABadevand&maxFeatures=5)
+| UDV | OWS | https://pulsgeo.udv.internal.miljoeportal.dk/geoserver/ows | For PULS's internal use only|
 | TEST | Rest | https://puls-api.test.miljoeportal.dk |
 | TEST | API Spec | https://puls-api.test.miljoeportal.dk/openapi/ |
 | TEST | PULS Web Site | https://puls.test.miljoeportal.dk/ |
-| TEST  | Geoserver WMS | https://arld-test-pulsgeo-app.azurewebsites.net/geoserver/wms | [Example](https://arld-test-pulsgeo-app.azurewebsites.net/geoserver/wms?layers=puls%3aAkvakulturanlaeg&SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&FORMAT=image%2Fpng&TRANSPARENT=TRUE&WIDTH=256&HEIGHT=256&CRS=EPSG%3A25832&STYLES=&BBOX=560000%2C6060000%2C780000%2C6280000) 
-| TEST  | Geoserver WFS | https://arld-test-pulsgeo-app.azurewebsites.net/geoserver/wfs |[Example](https://arld-test-pulsgeo-app.azurewebsites.net/geoserver/wfs?REQUEST=GetFeature&SERVICE=WFS&VERSION=1.0.0&Typename=puls:Badevand&BBOX=257261.69844020798,5904506.065857885,862738.301559792,6495493.934142115&maxFeatures=5)
-| TEST | OWS | https://puls-test-geo-app.azurewebsites.net/geoserver/ows | For PULS's internal use only|
+| TEST  | Geoserver WMS | https://pulsgeo.test.miljoeportal.dk/geoserver/wms | [Example](https://pulsgeo.test.miljoeportal.dk/geoserver/wms?REQUEST=GetMap&SERVICE=WMS&VERSION=1.3.0&FORMAT=image%2Fpng&STYLES=&TRANSPARENT=TRUE&LAYERS=puls%3ARegnbetingedeudloeb&WIDTH=1004&HEIGHT=865&CRS=EPSG%3A25832&BBOX=675344.0428901701%2C6146651.63970497%2C676477.989667552%2C6147628.595842854) 
+| TEST  | Geoserver WFS | https://pulsgeo.test.miljoeportal.dk/geoserver/wfs |[Example](https://pulsgeo.test.miljoeportal.dk/geoserver/wfs?REQUEST=GetFeature&SERVICE=WFS&VERSION=1.0.0&Typename=puls%3ABadevand&maxFeatures=5)
+| TEST | OWS | https://pulsgeo.test.internal.miljoeportal.dk/geoserver/ows | For PULS's internal use only|
 | DEMO | Rest | https://puls-api.demo.miljoeportal.dk |
 | DEMO | API Spec | https://puls-api.demo.miljoeportal.dk/openapi/ |
 | DEMO | PULS Web Site | https://puls.demo.miljoeportal.dk/ |
-| DEMO  | Geoserver WMS | https://arld-demo-pulsgeo-app.azurewebsites.net/geoserver/wms | [Example](https://arld-demo-pulsgeo-app.azurewebsites.net/geoserver/wms?layers=puls%3aAkvakulturanlaeg&SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&FORMAT=image%2Fpng&TRANSPARENT=TRUE&WIDTH=256&HEIGHT=256&CRS=EPSG%3A25832&STYLES=&BBOX=560000%2C6060000%2C780000%2C6280000) 
-| DEMO  | Geoserver WFS | https://arld-demo-pulsgeo-app.azurewebsites.net/geoserver/wfs |[Example](https://arld-demo-pulsgeo-app.azurewebsites.net/geoserver/wfs?REQUEST=GetFeature&SERVICE=WFS&VERSION=1.0.0&Typename=puls:Badevand&BBOX=257261.69844020798,5904506.065857885,862738.301559792,6495493.934142115&maxFeatures=5)
-| DEMO | OWS | https://puls-demo-geo-app.azurewebsites.net/geoserver/ows | For PULS's internal use only|
+| DEMO  | Geoserver WMS | https://pulsgeo.demo.miljoeportal.dk/geoserver/wms | [Example](https://pulsgeo.demo.miljoeportal.dk/geoserver/wms?REQUEST=GetMap&SERVICE=WMS&VERSION=1.3.0&FORMAT=image%2Fpng&STYLES=&TRANSPARENT=TRUE&LAYERS=puls%3ARegnbetingedeudloeb&WIDTH=1004&HEIGHT=865&CRS=EPSG%3A25832&BBOX=675344.0428901701%2C6146651.63970497%2C676477.989667552%2C6147628.595842854) 
+| DEMO  | Geoserver WFS | https://pulsgeo.demo.miljoeportal.dk/geoserver/wfs |[Example](https://pulsgeo.demo.miljoeportal.dk/geoserver/wfs?REQUEST=GetFeature&SERVICE=WFS&VERSION=1.0.0&Typename=puls%3ABadevand&maxFeatures=5)
+| DEMO | OWS | https://pulsgeo.demo.internal.miljoeportal.dk/geoserver/ows | For PULS's internal use only|
 | PROD | Rest | https://puls-api.prod.miljoeportal.dk |
 | PROD | API Spec | https://puls-api.prod.miljoeportal.dk/openapi/ |
 | PROD | PULS Web Site | https://puls.miljoeportal.dk/ |
-| PROD  | Geoserver WMS | https://arld-prod-pulsgeo-app.azurewebsites.net/geoserver/wms | [Example](https://arld-prod-pulsgeo-app.azurewebsites.net/geoserver/wms?layers=puls%3aAkvakulturanlaeg&SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&FORMAT=image%2Fpng&TRANSPARENT=TRUE&WIDTH=256&HEIGHT=256&CRS=EPSG%3A25832&STYLES=&BBOX=560000%2C6060000%2C780000%2C6280000) 
-| PROD  | Geoserver WFS | https://arld-prod-pulsgeo-app.azurewebsites.net/geoserver/wfs | [Example](https://arld-prod-pulsgeo-app.azurewebsites.net/geoserver/wfs?REQUEST=GetFeature&SERVICE=WFS&VERSION=1.0.0&Typename=puls:Badevand&BBOX=257261.69844020798,5904506.065857885,862738.301559792,6495493.934142115&maxFeatures=5)
-| PROD | OWS | https://puls-prod-geo-app.azurewebsites.net/geoserver/ows | For PULS's internal use only|
+| PROD  | Geoserver WMS | https://pulsgeo.miljoeportal.dk/geoserver/wms | [Example](https://pulsgeo.miljoeportal.dk/geoserver/wms?REQUEST=GetMap&SERVICE=WMS&VERSION=1.3.0&FORMAT=image%2Fpng&STYLES=&TRANSPARENT=TRUE&LAYERS=puls%3ARegnbetingedeudloeb&WIDTH=1004&HEIGHT=865&CRS=EPSG%3A25832&BBOX=675344.0428901701%2C6146651.63970497%2C676477.989667552%2C6147628.595842854) 
+| PROD  | Geoserver WFS | https://pulsgeo.miljoeportal.dk/geoserver/wfs | [Example](https://pulsgeo.miljoeportal.dk/geoserver/wfs?REQUEST=GetFeature&SERVICE=WFS&VERSION=1.0.0&Typename=puls%3ABadevand&maxFeatures=5)
+| PROD | OWS | https://pulsgeo.internal.miljoeportal.dk/geoserver/ows | For PULS's internal use only|
 
 If you need information on how to get authorized for using the REST endpoint, please click [here](https://github.com/danmarksmiljoeportal/puls/wiki/Authentication-and-Authorization).
 
