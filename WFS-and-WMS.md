@@ -12,26 +12,26 @@ PULS offers distribution tables that extract data from the main database and exp
 
 # **Regnbetingede Udløb: Stamdata**
  ## Attributes
-| Name | Type | Required |
-|--|--|--|
-| OutfallId | string | Ja |
-| Position | Point | Ja |
-| Name | string | Ja |
-| ReducedArea | double | Nej |
-| RetentionBasinVolume | double | Ja |
-| Type | string | Ja |
-| SewerStructure | string | Nej |
-| Authority | string | Nej |
-| Owner | string | Nej |
-| Started | dateTime | Ja |
-| Closed | string | Nej |
-| LatestDischargeYear | int | Nej |
-| LatestDischargeVolume | int | Nej |
-| LatestDischargeOverflows | int | Nej |
-| LatestDischargeCod | int | Nej |
-| LatestDischargeBod | int | Nej |
-| LatestDischargeNitrogen | int | Nej |
-| LatestDischargePhosphor | double | Nej |
+| Name | Type | Required | Values |
+|--|--|--|--|
+| OutfallId | string | Ja |  |
+| Position | Point | Ja |  |
+| Name | string | Ja |  |
+| ReducedArea | double | Nej |  |
+| RetentionBasinVolume | double | Ja |  |
+| Type | string | Ja |  |
+| SewerStructure | string | Nej | 0: ikke oplyst<br>1: SE<br>2: SF<br>3: OV<br>4: OVI<br>5: OS<br>6: OSI<br>7: OF<br>8: OFI<br>9: OK<br>10: OKI<br>11: NL<br>12: BE<br>13: UR<br>14: Bypass<br>15: SE Plan<br>16: SF Plan<br>17: SKYBRUD |
+| Authority | string | Nej |  |
+| Owner | string | Nej |  |
+| Started | dateTime | Ja |  |
+| Closed | string | Nej |  |
+| LatestDischargeYear | int | Nej |  |
+| LatestDischargeVolume | int | Nej |  |
+| LatestDischargeOverflows | int | Nej |  |
+| LatestDischargeCod | int | Nej |  |
+| LatestDischargeBod | int | Nej |  |
+| LatestDischargeNitrogen | int | Nej |  |
+| LatestDischargePhosphor | double | Nej |  |
 
 ## Indications (Outfall types based on SewerStructure):
 ![Outfall_indicators](https://github.com/user-attachments/assets/f1051381-a812-4239-b7d2-d6ffb7ca3e29)
