@@ -34,6 +34,7 @@ PULS offers distribution tables that extract data from the main database and exp
 | LatestDischargePhosphor | double | Nej |  |
 
 ## Indications (Outfall types based on SewerStructure) CURRENT
+![image](https://github.com/user-attachments/assets/8117e949-a7df-41e7-9239-afe37b729600)
 - Overløbsbygværk uden bassin: SewerStructure IN (3, 4) = (OV, OVI) and the station is still active.
 - Overløbsbygværk uden bassin (nedlagt): SewerStructure IN (3, 4) = (OV, OVI) and the station has been closed.
 - Overløbsbygværk med bassin: SewerStructure IN (5, 6, 7, 8, 9, 10) = (OS, OSI, OF, OFI, OK, OKI) and the station is still active
@@ -46,7 +47,7 @@ PULS offers distribution tables that extract data from the main database and exp
 - Andet (nedlagt): Others will be categorized in Andet and the station has been closed.
 
 ## Indications (Outfall types based on SewerStructure) PLANNED?
-![Outfall_indicators](https://github.com/user-attachments/assets/f1051381-a812-4239-b7d2-d6ffb7ca3e29)
+![image](https://github.com/user-attachments/assets/24eb3441-2c33-4a31-b64e-d8f1e64e0537)
 - Overløbsbygværk uden bassin: SewerStructure = 1 and the station is still active.
 - Overløbsbygværk uden bassin (nedlagt): SewerStructure = 1 and the station has been closed.
 - Overløbsbygværk med bassin: SewerStructure = 2 and the station is still active.
