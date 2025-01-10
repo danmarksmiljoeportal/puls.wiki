@@ -35,14 +35,14 @@ PULS offers distribution tables that extract data from the main database and exp
 
 ## Indications (Outfall types based on SewerStructure)
 ![image](https://github.com/user-attachments/assets/24eb3441-2c33-4a31-b64e-d8f1e64e0537)
-- Overløbsbygværk uden bassin: SewerStructure = 1 and the station is still active.
-- Overløbsbygværk uden bassin (nedlagt): SewerStructure = 1 and the station has been closed.
-- Overløbsbygværk med bassin: SewerStructure = 2 and the station is still active.
-- Overløbsbygværk med bassin (nedlagt): SewerStructure = 2 and the station has been closed.
-- Separat regnvand med bassin: SewerStructure IN (3, 4)  and the station is still active.
-- Separat regnvand med bassin (nedlagt): SewerStructure IN (3, 4)  and the station has been closed.
-- Separat regnvand uden bassin: SewerStructure IN (5, 6, 7, 8, 9, 10) and the station is still active.
-- Separat regnvand uden bassin (nedlagt): SewerStructure IN (5, 6, 7, 8, 9, 10) and the station has been closed.
+- Seperat regnvand uden bassin: SewerStructure = 1 and the station is still active.
+- Seperat regnvand uden bassin (nedlagt): SewerStructure = 1 and the station has been closed.
+- Seperat regnvand med bassin: SewerStructure = 2 and the station is still active.
+- Seperat regnvand med bassin (nedlagt): SewerStructure = 2 and the station has been closed.
+- Overløbsbygværk uden bassin: SewerStructure IN (3, 4)  and the station is still active.
+- Overløbsbygværk uden bassin (nedlagt): SewerStructure IN (3, 4)  and the station has been closed.
+- Overløbsbygværk med bassin: SewerStructure IN (5, 6, 7, 8, 9, 10) and the station is still active.
+- Overløbsbygværk med bassin (nedlagt): SewerStructure IN (5, 6, 7, 8, 9, 10) and the station has been closed.
 - Andet: Others will be categorized in Andet and the station is still active.
 - Andet (nedlagt): Others will be categorized in Andet and the station has been closed.
 
