@@ -70,6 +70,31 @@ PULS offers distribution tables that extract data from the main database and exp
 - Aktive: The station is still active
 - Nedlagt: The station has been closed.
 
+# **Badevand: Stamdata**
+ ## Attributes
+| Name | Type | Required |
+|--|--|--|
+| BathingwaterStationId | string | Ja |
+| Position | Point | Ja |
+| Name | string | Ja |
+| Dkbw | int | Ja |
+| Responsible | string | Nej |
+| StatementUrl | string | Nej |
+| LatestClassification | string | Nej |
+| LatestSample | string | Nej |
+| ReportUrl | string | Ja |
+| ProfileUrl | string | Nej |
+| WaterType | string | Ja |
+| BlueFlag | boolean | Ja |
+
+## Indications (based on their latest classification):
+![image](https://github.com/danmarksmiljoeportal/puls/assets/33823923/1db89e03-0fd9-488a-b7cd-1842778c7bb9)
+- Udmærket: Excellent
+- God: Good 
+- Tilfredsstillende: Sufficient
+- Ringe: Poor
+- Utilgængelig: Unavailable
+
 # Renseanlæg: Stamdata
 ## Attributes
 | Name | Type | Required |
@@ -97,27 +122,33 @@ PULS offers distribution tables that extract data from the main database and exp
 - Aktiv: The station is still active
 - Nedlagt: The station has been closed.
 
-# **Badevand: Stamdata**
- ## Attributes
+
+# Renseanlæg Udløb
+## Attributes
 | Name | Type | Required |
 |--|--|--|
-| BathingwaterStationId | string | Ja |
-| Position | Point | Ja |
+| WwtpId | string | Ja |
+| WwtpName | string | Ja |
+| WwtpPosition | Point | Ja |
+| WwtpAuthority | string | Nej |
+| WwtpDesignedCapacity | int | Ja |
+| WwtpAuthorizedLoad | int | Nej |
+| WwtpTreatmentType | string | Nej |
+| WwtpAuthorizedLoadInterval | string | Nej |
+| WwtpOwner | string | Nej |
+| WwtpStarted | dateTime | Ja |
+| WwtpClosed | string | Nej |
+| WwtpDischargeType | string | Nej |
+| WwtpLatestDischargeYear | int | Nej |
+| WwtpLatestDischargeVolume | int | Nej |
+| WwtpLatestDischargeCod | int | Nej |
+| WwtpLatestDischargeBod | int | Nej |
+| WwtpLatestDischargeNitrogen | int | Nej |
+| WwtpLatestDischargePhosphor | double | Nej |
+| OutletId | guid | Ja |
 | Name | string | Ja |
-| Dkbw | int | Ja |
-| Responsible | string | Nej |
-| StatementUrl | string | Nej |
-| LatestClassification | string | Nej |
-| LatestSample | string | Nej |
-| ReportUrl | string | Ja |
-| ProfileUrl | string | Nej |
-| WaterType | string | Ja |
-| BlueFlag | boolean | Ja |
 
-## Indications (based on their latest classification):
-![image](https://github.com/danmarksmiljoeportal/puls/assets/33823923/1db89e03-0fd9-488a-b7cd-1842778c7bb9)
-- Udmærket: Excellent
-- God: Good 
-- Tilfredsstillende: Sufficient
-- Ringe: Poor
-- Utilgængelig: Unavailable
+
+
+## Indications:
+Ingen signatur
