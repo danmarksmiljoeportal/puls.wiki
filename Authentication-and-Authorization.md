@@ -7,6 +7,10 @@ In order to communicate with the api, the code has to use the OAUTH codeflow aga
 
 You will not need any roles in order to access the endpoint, but your organisation or company needs to have been registered in the PULS database. The access you will be granted will usually be only for your own data. The types of data will depend on whether you are registered as a municipality or laboratory.
 
+Even though you do not need roles, we do have a few roles that will have effects on your access:
+* miljoe_puls_support: ensures that the user is only allowed to read data and cannot update any data on the database, regardless of his or her CVR.
+* miljoe_punktkilder_analyseresultater_laboratorium: allows laboratories access to edit "Prøvetagningsplaner" (Bathing Water Schedules).
+
 Please contact Danmarks Miljøportal's support at support@miljoeportal.dk to get a client id and client secret for authorization or to get registered in PULS as a data provider.
 
 ## Authorization
