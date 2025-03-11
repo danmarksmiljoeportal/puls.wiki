@@ -7,6 +7,7 @@ PULS offers distribution tables that extract data from the main database and exp
 | Regnbetingede Udløb: Stamdata |  Indeholder data om regnbetingede udløb, som de er indberettet til PULS (PunktUdLedningsSystem) som samler vandmålinger fra punktkilder såsom industri, regnbetingede udløb og spredt bebyggelse samt badevand. Myndigheder kan via PULS indberette spildevands- og badevandsdata og foretage beregninger. Datasættene indeholder stamdataoplysninger som fx som fx navn på RBU, lokalitet, ejer, myndighed, rensetype, og bygværkstype. | [Example](https://pulsgeo.miljoeportal.dk/geoserver/wms?layers=puls%3aRegnbetingedeudloeb&SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&FORMAT=image%2Fpng&TRANSPARENT=TRUE&WIDTH=256&HEIGHT=256&CRS=EPSG%3A25832&STYLES=&BBOX=450000%2C6280000%2C560000%2C6390000) | [Example](https://pulsgeo.miljoeportal.dk/geoserver/wfs?REQUEST=GetFeature&SERVICE=WFS&VERSION=1.0.0&Typename=puls:Regnbetingedeudloeb&BBOX=257261.69844020798,5904506.065857885,862738.301559792,6495493.934142115&maxFeatures=5)
 | Akvakulturanlæg: Stamdata | Indeholder data om akvakulturanlæg, som de er indberettet til PULS (PunktUdLedningsSystem) som samler vandmålinger fra punktkilder såsom industri, regnbetingede udløb og spredt bebyggelse samt badevand. Datasættene indeholder stamdataoplysninger som fx navn på anlæg, lokalitet, ejer, myndighed, udledningspunkt, type og rensetype. | [Example](https://pulsgeo.miljoeportal.dk/geoserver/wms?REQUEST=GetMap&SERVICE=WMS&VERSION=1.3.0&FORMAT=image%2Fpng&STYLES=&TRANSPARENT=TRUE&LAYERS=puls%3AAkvakulturanlaeg&WIDTH=673&HEIGHT=779&CRS=EPSG%3A25832&BBOX=484092.9818218718%2C6151105.993615708%2C555320.3387614393%2C6233594.973206532) | [Example](https://pulsgeo.miljoeportal.dk/geoserver/wfs?REQUEST=GetFeature&SERVICE=WFS&VERSION=1.0.0&Typename=puls:Akvakulturanlaeg&BBOX=257261.69844020798,5904506.065857885,862738.301559792,6495493.934142115&maxFeatures=5)
 | Badevand: Stamdata | Indeholder data om badevandsstationer, som de er indberettet til PULS (PunktUdLedningsSystem) som samler vandmålinger fra punktkilder såsom industri, regnbetingede udløb og spredt bebyggelse samt badevand. Myndigheder kan via PULS indberette spildevands- og badevandsdata og foretage beregninger. Her kontrollerer kommuner løbende badevandskvaliteten fra 1. juni til 1. september. Datasættet indeholder stamdataoplysninger, herunder stationstype, vandtype, vandområde mv. | [Example](https://pulsgeo.miljoeportal.dk/geoserver/wms?REQUEST=GetMap&SERVICE=WMS&VERSION=1.3.0&FORMAT=image%2Fpng&STYLES=&TRANSPARENT=TRUE&LAYERS=puls%3ABadevand&WIDTH=673&HEIGHT=779&CRS=EPSG%3A25832&BBOX=484092.9818218718%2C6151105.993615708%2C555320.3387614393%2C6233594.973206532) |  [Example](https://pulsgeo.miljoeportal.dk/geoserver/wfs?REQUEST=GetFeature&SERVICE=WFS&VERSION=1.0.0&Typename=puls:Badevand&BBOX=257261.69844020798,5904506.065857885,862738.301559792,6495493.934142115&maxFeatures=5)|
+| Kontrol: Stamdata | TBD | TBD | TBD |
 | Renseanlæg: Udløb | Indeholder data om renseanlæg og deres udløb | [Example](https://pulsgeo.miljoeportal.dk/geoserver/wms?REQUEST=GetMap&SERVICE=WMS&VERSION=1.3.0&FORMAT=image%2Fpng&STYLES=&TRANSPARENT=TRUE&LAYERS=puls%3ARenseanlaegudloeb&WIDTH=673&HEIGHT=779&CRS=EPSG%3A25832&BBOX=484092.9818218718%2C6151105.993615708%2C555320.3387614393%2C6233594.973206532) | [Example](https://pulsgeo.miljoeportal.dk/geoserver/wfs?REQUEST=GetFeature&SERVICE=WFS&VERSION=1.0.0&Typename=puls:Renseanlaegudloeb&BBOX=257261.69844020798,5904506.065857885,862738.301559792,6495493.934142115&maxFeatures=5)|
 
 # **Regnbetingede Udløb: Stamdata**
@@ -86,14 +87,43 @@ PULS offers distribution tables that extract data from the main database and exp
 | ProfileUrl | string | Nej |
 | WaterType | string | Ja |
 | BlueFlag | boolean | Ja |
+| Closed | datetime | Nej |
+| BathingPoint| boolean | Ja |
+| WinterBathingPoint| boolean | Ja |
+| HandicapAccess| boolean | Ja |
 
 ## Indications (based on their latest classification):
-![image](https://github.com/danmarksmiljoeportal/puls/assets/33823923/1db89e03-0fd9-488a-b7cd-1842778c7bb9)
+![image](https://github.com/user-attachments/assets/4ab96251-30ef-42c1-bc8a-fdd7324bd4bd)
+
 - Udmærket: Excellent
 - God: Good 
 - Tilfredsstillende: Sufficient
 - Ringe: Poor
 - Utilgængelig: Unavailable
+- Nedlagt: Closed down
+
+# **Kontrol: Stamdata**
+ ## Attributes
+| Name | Type | Required |
+|--|--|--|
+| BathingwaterStationId | string | Ja |
+| Position | Point | Ja |
+| Name | string | Ja |
+| EarlierDkbw | int | Nej |
+| Responsible | string | Nej |
+| StatementUrl | string | Nej |
+| LatestClassification | string | Nej |
+| LatestSample | string | Nej |
+| ReportUrl | string | Ja |
+| ProfileUrl | string | Nej |
+| WaterType | string | Ja |
+| BlueFlag | boolean | Ja |
+| Closed | datetime | Nej |
+
+## Indications (based on their activeness):
+![image](https://github.com/user-attachments/assets/46f4c7ee-67bf-4dc9-ae03-97225221535b)
+- Aktiv: The station is still active
+- Nedlagt: The station has been closed.
 
 # Renseanlæg: Stamdata
 ## Attributes
