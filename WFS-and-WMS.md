@@ -34,7 +34,7 @@ PULS offers distribution tables that extract data from the main database and exp
 | LatestDischargePhosphor | double | Nej |  |
 
 ## Indications (Outfall types based on SewerStructure)
-![image](https://github.com/user-attachments/assets/5ccac987-c483-4e0e-aebd-784e29bbbf4f)
+![image](https://github.com/user-attachments/assets/830a825e-d781-43ad-a494-d41865964e1d)
 - Seperat regnvand uden bassin: SewerStructure = 1 and the station is still active.
 - Seperat regnvand uden bassin (nedlagt): SewerStructure = 1 and the station has been closed.
 - Seperat regnvand med bassin: SewerStructure = 2 and the station is still active.
@@ -119,6 +119,9 @@ PULS offers distribution tables that extract data from the main database and exp
 | WaterType | string | Ja |
 | BlueFlag | boolean | Ja |
 | Closed | datetime | Nej |
+| BathingPoint| boolean | Ja |
+| WinterBathingPoint| boolean | Ja |
+| HandicapAccess| boolean | Ja |
 
 ## Indications (based on their activeness):
 ![image](https://github.com/user-attachments/assets/46f4c7ee-67bf-4dc9-ae03-97225221535b)
