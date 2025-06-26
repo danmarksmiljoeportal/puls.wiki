@@ -14,6 +14,7 @@ Welcome to the **PULS Data Import Guide**. This documentation explains how to im
     - [3.1. Regnbetingede udløb](####3.1-regnbetingede-udløb)
     - [3.2. Renseanlæg](####3.2-renseanlæg)
     - [3.3. Akvakulturanlæg](####3.3-akvakulturanlæg)
+  - [4. Klassifikation (EEA)](###4-klassifikation-(eea))
 - [Successful Upload Confirmation](##susccessful-upload-confirmation)  
 - [Common Upload Errors and Their Causes](##common-upload-errors-and-their-causes)  
 ---
