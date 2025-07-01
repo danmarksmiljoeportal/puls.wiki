@@ -102,7 +102,7 @@ PULS offers distribution tables that extract data from the main database and exp
 - Utilgængelig: Unavailable
 - Nedlagt: Closed down
 
-# **Kontrol: Stamdata**
+# **Kontrolstation: Stamdata**
  ## Attributes
 | Name | Type | Required |
 |--|--|--|
