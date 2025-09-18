@@ -114,7 +114,6 @@ PULS offers distribution tables that extract data from the main database and exp
 | StatementUrl | string | Nej |
 | LatestClassification | string | Nej |
 | LatestSample | string | Nej |
-| ReportUrl | string | Ja |
 | ProfileUrl | string | Nej |
 | WaterType | string | Ja |
 | BlueFlag | boolean | Ja |
