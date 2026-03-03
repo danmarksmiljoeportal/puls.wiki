@@ -32,6 +32,13 @@ PULS offers distribution tables that extract data from the main database and exp
 | LatestDischargeBod | int | Nej |  |
 | LatestDischargeNitrogen | int | Nej |  |
 | LatestDischargePhosphor | double | Nej |  |
+| LatestNormalDischargeYear | int | Nej |  |
+| LatestNormalDischargeVolume | int | Nej |  |
+| LatestNormalDischargeOverflows | int | Nej |  |
+| LatestNormalDischargeCod | int | Nej |  |
+| LatestNormalDischargeBod | int | Nej |  |
+| LatestNormalDischargeNitrogen | int | Nej |  |
+| LatestNormalDischargePhosphor | double | Nej |  |
 
 ## Indications (Outfall types based on SewerStructure)
 ![image](https://github.com/user-attachments/assets/830a825e-d781-43ad-a494-d41865964e1d)
