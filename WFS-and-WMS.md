@@ -39,9 +39,12 @@ PULS offers distribution tables that extract data from the main database and exp
 | LatestNormalDischargeBod | int | Nej |  |
 | LatestNormalDischargeNitrogen | int | Nej |  |
 | LatestNormalDischargePhosphor | double | Nej |  |
+| MixingZone | double | Nej | Blandingszonens **diameter** i meter |
+| MixingZoneArea | Polygon | Nej | Blandingszonen som polygon — cirkel om `Position` med radius `MixingZone`|
 
 ## Indications (Outfall types based on SewerStructure)
-![image](https://github.com/user-attachments/assets/830a825e-d781-43ad-a494-d41865964e1d)
+<img width="1097" height="705" alt="image" src="https://github.com/user-attachments/assets/4166208a-3555-4d15-8d2f-c24905aa4f34" />
+
 - Seperat regnvand uden bassin: SewerStructure = 1 and the station is still active.
 - Seperat regnvand uden bassin (nedlagt): SewerStructure = 1 and the station has been closed.
 - Seperat regnvand med bassin: SewerStructure = 2 and the station is still active.
@@ -52,6 +55,7 @@ PULS offers distribution tables that extract data from the main database and exp
 - Overløbsbygværk med bassin (nedlagt): SewerStructure IN (5, 6, 7, 8, 9, 10) and the station has been closed.
 - Andet: Others will be categorized in Andet and the station is still active.
 - Andet (nedlagt): Others will be categorized in Andet and the station has been closed.
+- Blandingszone: a blue unfilled circle is drawn around the outfall when `MixingZone` is set. It is only rendered when zoomed in closer than scale 1:11.427.
 
 # Akvakulturanlæg: Stamdata
 ## Attributes
@@ -188,6 +192,5 @@ PULS offers distribution tables that extract data from the main database and exp
 | Name | string | Ja |
 
 
-
 ## Indications:
-Ingen signatur
+<img width="866" height="147" alt="image" src="https://github.com/user-attachments/assets/949787a4-d861-4346-921d-3eebc69ef2a4" />
